@@ -1,5 +1,3 @@
-<img width="100%" src="assets/waqar.jpg" alt="Syed Waqar Ul Haq · Embedded Software Engineer · Forchheim, Germany">
-
 <p align="center">
   <a href="https://www.linkedin.com/in/wiki1998-dev/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
   <a href="#selected-projects">Projects</a> &nbsp; · &nbsp;
